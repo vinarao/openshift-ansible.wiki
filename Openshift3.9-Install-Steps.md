@@ -213,22 +213,6 @@ METHOD 1:
 # Install Contrail SDN on an existing OpenShift setup
 
 * Remove the existing SDN (OVS, calico, nuage, etc). Refer to respective manuals for help
- For Contrail 4.X
-
-* Download packages
-
-  1. **For Contrail 4.X**
-
-       Download the package from Juniper site
-       Download from [here](https://www.juniper.net/support/downloads/?p=contrail#sw)
-  
-       IMAGE: Redhat 7 + Kubernetes
-     
-         (ansible-node)# wget <contrail-container-image>.tgz && tar -xvzf <contrail-container-image>.tgz
-
-  2. **For Contrail 5.X**
-
-       Proceed without downloading any packages
 
 * On masters, we need the following docker containers
 
