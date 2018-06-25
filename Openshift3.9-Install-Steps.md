@@ -4,7 +4,10 @@
 
 # Install OpenShift + Contrail SDN
 
-## Launch Instances (Azure/AWS/Baremetal)
+## Prerequisites: 
+
+   The system requirements vary per host type:
+
 
     * Master Node   (x1 / x3 for HA)
     
