@@ -162,7 +162,7 @@ METHOD 1:
 
    Example for HA master, refer [here](https://github.com/juniper/openshift-contrail/blob/master/openshift/install-files/all-in-one/ose-install-ha)
 
-       (ansible-node)# vi /root/openshift-ansible/inventory/byo/ose-install
+       (ansible-node)# vi /root/openshift-ansible/inventory/ose-install
 
               [OSEv3:vars]
               ...
