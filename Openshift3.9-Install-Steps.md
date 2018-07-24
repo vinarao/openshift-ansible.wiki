@@ -70,11 +70,12 @@
 
 * Install the following package, which provides OpenShift Container Platform utilities
       
-       (all-nodes)# yum install atomic-openshift-excluder atomic-openshift-utils git python-netaddr -y
+       Red Hat: (all-nodes)# yum install atomic-openshift-excluder atomic-openshift-utils git python-netaddr -y
+       Centos: (all-nodes)# yum install git python-netaddr -y
 
 * Remove the atomic-openshift packages from the list for the duration of the installation 
 
-       (all-nodes)# atomic-openshift-excluder unexclude -y
+       Red Hat: (all-nodes)# atomic-openshift-excluder unexclude -y
        
 * Enable SSH access for root user 
 
@@ -125,7 +126,7 @@ METHOD 1:
 * Clone OpenShift-Ansible repo
 
        (ansible-node)# cd /root
-       (ansible-node)# git clone http://github.com/Juniper/openshift-ansible -b contrail-release-3.9
+       (ansible-node)# git clone http://github.com/Juniper/openshift-ansible -b release-3.9-contrail
        
        
   METHOD2: **(Placeholder as TAR BALL does not exist)**
