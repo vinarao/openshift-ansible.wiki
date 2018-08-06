@@ -60,10 +60,6 @@
                          --enable="rhel-7-server-ansible-2.5-rpms"
 ## Installing Base packages (REDHAT & CENTOS)
 
-* Install EPEL
-
-       (all-nodes)# yum install wget -y && wget -O /tmp/epel-release-latest-7.noarch.rpm https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh /tmp/epel-release-latest-7.noarch.rpm
-
 * Update the system to use the latest packages
 
        (all-nodes)# yum update -y
