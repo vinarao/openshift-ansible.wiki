@@ -72,6 +72,7 @@
 * Remove the atomic-openshift packages from the list for the duration of the installation 
 
        Red Hat: (all-nodes)# atomic-openshift-excluder unexclude -y
+       CentOS:(all-nodes)# origin-openshift-excluder unexclude -y
        
 * Enable SSH access for root user 
 
