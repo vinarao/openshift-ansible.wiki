@@ -12,7 +12,7 @@
     * Master Node   (x1 / x3 for HA)
     
         IMAGE:      RHEL 7.5 (Centos 7.5)
-        CPU/RAM:    4 CPU / 32 GB RAM
+        CPU/RAM:    8 CPU / 64 GB RAM
         DISK:       250 GB
         SEC GRP:    Allow all traffic from everywhere
     
