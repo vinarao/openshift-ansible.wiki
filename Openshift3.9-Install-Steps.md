@@ -205,7 +205,7 @@ METHOD 1:
 
 * Check if you can open & login to Contrail & OpenShift Web-UI, else flush iptables
 
-       Contrail: https://<master-node-ip>:8143
+       Contrail: https://<infra-node-ip>:8143
 
        OpenShift: https://<master-node-ip>:8443
 
